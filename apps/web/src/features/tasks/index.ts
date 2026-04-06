@@ -1,0 +1,1 @@
+export { TasksPageView } from './pages/tasks-page';

@@ -1,0 +1,1 @@
+export { ProjectsPageView } from './pages/projects-page';
